@@ -1,2 +1,1 @@
-# cline_test
-Test repository created with Cline
+这是测试github mcp工具的项目
